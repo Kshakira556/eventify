@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1e7f4b1e-3c88-4f0b-923a-b0e4c0d5c9e0",
+    "name": "Alice",
+    "email": "alice@example.com",
+    "event": "Conference",
+    "createdAt": "2025-09-24T15:24:21.085Z",
+    "active": true
+  },
+  {
+    "id": "6b2c1e4b-a3c1-4f2b-a8d9-1c1b2e9d3f44",
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "event": "React Workshop",
+    "createdAt": "2025-09-24T15:45:01.924Z",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Test03",
+    "email": "testuser03@example.com",
+    "event": "React Workshop",
+    "createdAt": "2025-09-24T20:21:01.907Z"
+  },
+  {
+    "id": 4,
+    "name": "New User",
+    "email": "newuser@example.com",
+    "event": "Vue Workshop",
+    "createdAt": "2025-09-24T20:24:31.541Z"
+  },
+  {
+    "id": "4df2a146-94ac-4c73-ad50-a93828462327",
+    "name": "Edited",
+    "email": "example@test.com",
+    "event": "Deno Meetup",
+    "createdAt": "2025-09-24T21:09:53.192Z",
+    "active": true
+  }
+]
